@@ -59,7 +59,7 @@ const resourceGroups = [
         title: "AOV META",
         label: "AoV · professional match analysis",
         description:
-          "Learn from professional Arena of Valor matches through breakdowns of macro, drafting, rotations, win conditions, and team strategies. Most videos are in Vietnamese.",
+          "Content creator.",
         href: "https://www.youtube.com/@AOVMeta",
         action: "Visit YouTube Channel",
       },
@@ -125,31 +125,15 @@ const resourceGroups = [
     id: "recommended",
     title: "Recommended Channels & Websites",
     description:
-      "Learn from official resources and the wider community. This section can also feature ETIC players and teams who share streams, match analysis, and coaching content.",
+      "Learn from official resources and the wider community. This section can also feature various players and teams who share streams in our Discord server, match analysis, and coaching content.",
     resources: [
       {
-        title: "Honor of Kings — Official Game Guides",
+        title: "Honor of Kings — Official Lessons",
         label: "Official website",
         description:
-          "The official Honor of Kings guide hub, with game guides and pro guides to help you learn the basics and develop more advanced skills.",
-        href: "https://www.honorofkings.com/global-en/tutorial.html",
+          "The official Honor of Kings Power-up program series.",
+        href: "https://youtu.be/I5NgdmQ3rrw?si=B7d-XSUDN-OEzFto",
         action: "Visit Official Guides",
-      },
-      {
-        title: "Honor of Kings — Official YouTube",
-        label: "Official channel",
-        description:
-          "Follow the official channel for game updates, announcements, videos, and other Honor of Kings content.",
-        href: "https://www.youtube.com/c/HonorofKingsOfficial",
-        action: "Visit YouTube Channel",
-      },
-      {
-        title: "Mobile Games Network",
-        label: "ETIC match coverage",
-        description:
-          "A community creator who has published ETIC match commentary, including coverage of Hussars vs Vindex. Visit the channel for more mobile gaming content.",
-        href: "https://www.youtube.com/@MobileGamesNetwork",
-        action: "Visit YouTube Channel",
       },
     ],
     channelGroups: [
@@ -160,7 +144,7 @@ const resourceGroups = [
             title: "DPS Kaji",
             label: "TikTok creator",
             description:
-              "Community creator profile shared with the ETIC player development library.",
+              "Community content creator.",
             href: "https://www.tiktok.com/@dps.kaji",
             action: "Open TikTok Profile",
           },
@@ -168,7 +152,7 @@ const resourceGroups = [
             title: "Kovas",
             label: "TikTok creator",
             description:
-              "Community creator profile shared with the ETIC player development library.",
+              "Community content creator.",
             href: "https://www.tiktok.com/@vdx.kovas",
             action: "Open TikTok Profile",
           },
@@ -176,7 +160,7 @@ const resourceGroups = [
             title: "Naeyo",
             label: "TikTok creator",
             description:
-              "Community creator profile shared with the ETIC player development library.",
+              "Community content creator.",
             href: "https://www.tiktok.com/@eclipt00",
             action: "Open TikTok Profile",
           },
@@ -189,7 +173,7 @@ const resourceGroups = [
             title: "Acalonis",
             label: "Twitch streamer",
             description:
-              "Community streamer channel shared with the ETIC player development library.",
+              "Community content creator.",
             href: "https://www.twitch.tv/acalonis",
             action: "Open Twitch Channel",
           },
@@ -197,7 +181,7 @@ const resourceGroups = [
             title: "Dragonsk1ng",
             label: "Twitch streamer",
             description:
-              "Community streamer channel shared with the ETIC player development library.",
+              "Community content creator.",
             href: "https://www.twitch.tv/dragonsk1ng",
             action: "Open Twitch Channel",
           },
@@ -205,11 +189,10 @@ const resourceGroups = [
             title: "LightBringer",
             label: "Twitch streamer",
             description:
-              "Community streamer channel shared with the ETIC player development library.",
+              "Community content creator.",
             href: "https://www.twitch.tv/lightbringermoba",
             action: "Open Twitch Channel",
-          },
-        ],
+          },        ],
       },
       {
         platform: "YouTube",
@@ -218,7 +201,7 @@ const resourceGroups = [
             title: "Fission",
             label: "YouTube creator",
             description:
-              "Community creator channel shared with the ETIC player development library.",
+              "Community content creator.",
             href: "https://www.youtube.com/@IamFission",
             action: "Open YouTube Channel",
           },
@@ -226,7 +209,7 @@ const resourceGroups = [
             title: "JonSnow",
             label: "YouTube creator",
             description:
-              "Community creator channel shared with the ETIC player development library.",
+              "Community content creator.",
             href: "https://www.youtube.com/@JonSnow_ghaith",
             action: "Open YouTube Channel",
           },
@@ -238,6 +221,15 @@ const resourceGroups = [
             href: "https://www.youtube.com/@TeamVindex",
             action: "Open YouTube Channel",
           },
+	  {
+            title: "Twisted",
+            label: "YouTube creator",
+            description:
+              "Community content creator.",
+            href: "https://www.youtube.com/@OTBaDTz",
+            action: "Open YouTube Channel",
+          },
+
         ],
       },
     ],
